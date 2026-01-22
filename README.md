@@ -1,4 +1,5 @@
-# Step 1: Create AWS Free Tier Account & Launch EC2 Instance
+# Directus Deployment
+## Step 1: Create AWS Free Tier Account & Launch EC2 Instance
 
 ## Create AWS Account
 Follow the official AWS documentation to create your free tier account:
@@ -14,7 +15,8 @@ Once your AWS account is ready:
 - In the search bar at the top, type **EC2**
 - Click on **EC2** to open the EC2 Dashboard
 
-### 2. Launch Instance
+# Directus Deployment### 2. Launch 
+Instance
 - Click the **Launch Instance** button
 - You'll be guided through the instance configuration
 
@@ -38,6 +40,18 @@ An AMI (Amazon Machine Image) is a pre-configured template that contains the ope
 **What is Instance Type?**  
 Instance type defines the hardware resources (CPU, memory, storage) allocated to your virtual machine. t2.micro/t3.micro provides 1 vCPU and 1GB RAM, sufficient for development and testing.
 
+#### Key Pair (Login Credentials)
+- Click **Create new key pair**
+- Key pair name: `vegastack-key`
+- Key pair type: **RSA**
+- Private key file format: **.pem** (for Mac/Linux) or **.ppk** (for Windows/PuTTY)
+- Click **Create key pair** - the file will download automatically
+- **Save this file securely** on your local PC (you'll need it to connect to the instance)
+
+**What is a Key Pair?**  
+A key pair consists of a public key (stored on AWS) and a private key (downloaded to your computer). It's used for secure SSH authentication to connect to your remote server without using passwords.
+
+**Important:** Keep the private key file safe - you cannot download it again, and without it, you won't be able to access your instance.
 #### Security Group
 - Keep the **default security group** settings
 
